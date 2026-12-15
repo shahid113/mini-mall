@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/store.svg">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<title>Mini Mall – Little Cashier | A shopping game for kids</title>
+<meta name="description" content="Run a pretend checkout in Mini Mall, a kids’ cashier game for Android. Scan groceries, count change and pack bags across 30 levels and six shops.">
+</head>
+<body>
+<div class="awning"></div>
+<header class="wrap">
+<a class="brand" href="index.html" aria-label="Mini Mall home"><img src="assets/store.svg" alt="">Mini<span>Mall</span></a>
+<button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation" hidden>☰</button>
+<nav id="navigation" aria-label="Main">
+<a href="index.html" aria-current="page">Home</a>
+<a href="index.html#how">How to play</a>
+<a href="index.html#shops">Shops</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+</nav>
+<a class="btn small" href="https://play.google.com/store/apps/details?id=com.nexumbyte.minimall"><img src="assets/play.svg" alt="">Google Play</a>
+</header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<div class="eyebrow"><img src="assets/star.png" alt=""> Little Cashier Game</div>
+<h1>Run your own <span>mini mall!</span></h1>
+<p>Scan groceries, count change and pack bags for friendly shoppers in this playful Android game for kids.</p>
+<div class="actions">
+<button class="btn primary" id="try" hidden><i></i>Try a checkout</button>
+<a class="learn" href="#how">How to play <span>↓</span></a>
+</div>
+</div>
+<div class="art">
+<img class="cover" src="assets/logo.png" fetchpriority="high" width="1254" height="1254" alt="A smiling cash register, scanner, fresh groceries and a gold star coin">
+<svg class="rays" viewBox="0 0 80 75" aria-hidden="true"><path d="m12 54 30 9M26 14l30 29M69 6l3 24" stroke="currentColor" stroke-linecap="round" stroke-width="10"/></svg>
+<span class="spark one"></span><span class="spark two"></span><span class="spark three"></span>
+</div>
+</section>
+<section id="how" class="blue">
+<div class="wrap">
+<h2>How to play</h2>
+<div class="steps">
+<article><div><img src="assets/milk.png" alt=""><img src="assets/apple.png" alt=""></div><h3>1. Scan the basket</h3><p>Tap each item to ring it up. Put loose fruit and veggies on the scale to weigh them.</p></article>
+<article><div><img src="assets/card.png" alt=""></div><h3>2. Take payment</h3><p>Count out the right change for cash, or help your customer pay by card.</p></article>
+<article><div><img src="assets/bag_regular.png" alt=""></div><h3>3. Pack with care</h3><p>Keep cold treats chilled and fragile items safe. Earn stars and spend coins on decorations.</p></article>
+</div>
+</div>
+</section>
+<section id="shops" class="wrap">
+<h2>Six shops to explore</h2>
+<p>Play through 30 levels or start a fresh basket in Free Play.</p>
+<div class="shops">
+<figure><img src="assets/milk.png" alt=""><figcaption>Grocery<small>Levels 1–5</small></figcaption></figure>
+<figure><img src="assets/banana.png" alt=""><figcaption>Fruit & Veg<small>Levels 6–10</small></figcaption></figure>
+<figure><img src="assets/cupcake.png" alt=""><figcaption>Bakery<small>Levels 11–15</small></figcaption></figure>
+<figure><img src="assets/teddy.png" alt=""><figcaption>Toy Store<small>Levels 16–20</small></figcaption></figure>
+<figure><img src="assets/shirt.png" alt=""><figcaption>Clothing<small>Levels 21–25</small></figcaption></figure>
+<figure><img src="assets/apple.png" alt=""><figcaption>Mega Market<small>Levels 26–30</small></figcaption></figure>
+</div>
+</section>
+<section class="family wrap">
+<div><h2>For families</h2><p>Play all 30 levels offline without an account. When online, players can skip optional ads for bonus coins and keep their level rewards.</p><a href="privacy-policy.html">Read our privacy policy →</a></div>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.nexumbyte.minimall"><img src="assets/play.svg" alt="">View on Google Play</a>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="index.html" aria-label="Mini Mall home"><img src="assets/store.svg" alt="">Mini<span>Mall</span></a><span>© 2026 Mini Mall</span><a href="privacy-policy.html">Privacy Policy</a></footer>
+<dialog aria-labelledby="demo-title">
+<form method="dialog"><button aria-label="Close checkout">×</button></form>
+<h2 id="demo-title">Your first checkout</h2>
+<p id="task" aria-live="polite"></p>
+<div id="basket"></div>
+<p id="total" role="status"></p>
+</dialog>
+</body>
+</html>
